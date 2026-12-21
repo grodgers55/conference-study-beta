@@ -19,7 +19,7 @@ Requires macOS 12 or later, on Apple Silicon or Intel Macs.
 ## Conference outlines
 
 Ready-made conference outlines you can add to your Library: **[Conference outlines](../../releases/tag/outlines)**.
-Download a `.csoutline` file, then in the app's Library choose **Open shared outline…** and **Add to Library**.
+Download a `.csoutline` file. Then, in the app's Library, click **Import outline › Open shared outline…**, pick the file, and click **Add to Library**.
 
 Available now: *The Believers (2)*, December Semiannual Training (2026), 12 messages.
 
