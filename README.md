@@ -3,7 +3,10 @@
 Conference Study is an offline Mac app for studying conference message outlines:
 - notes under each outline point, with the referenced verses beside them;
 - highlights everywhere;
-- recordings and transcripts matched to the outline.
+- recordings and transcripts matched to the outline;
+- the Ministry Library, for looking up what a point quotes or any topic.
+
+Everything works without the internet except Ministry Library look-ups.
 
 This page is for beta testers. It holds the downloads and the instructions; the app's source code isn't here.
 
@@ -47,13 +50,13 @@ You need to do this once for each version you install from a disk image.
 The app may ask for access to your **Documents** folder (where it keeps your conferences), and, if you use them, the
 microphone or speech recognition. These requests can come back after you install a new version. That's expected during the beta.
 
-## The sample conference
+## Preloaded conferences
 
-The first time you open the app, your Library already has one conference in it: the 2026 Thanksgiving conference,
-*The Overcoming Life as Portrayed in Song of Songs*. It has all six messages, and Message One has its recording and transcript, so you can try
-notes, verses, highlights and audio before importing your own outlines.
+The first time you open the app, your Library already has two conferences in it:
+- **The 2026 Thanksgiving conference**, *The Overcoming Life as Portrayed in Song of Songs*: all six messages, with Message One's recording and transcript. Use it to try notes, verses, highlights and audio.
+- **The Believers (2)**, the December 2026 Semiannual Training outline: all 12 messages.
 
-It's yours to write in. To remove it, use its **⋯** menu in the Library and choose **Move to Trash**. It won't come
+They're yours to write in. To remove one, use its **⋯** menu in the Library and choose **Move to Trash**. It won't come
 back, even when you install a new version.
 
 ## Installing a new version
