@@ -17,7 +17,12 @@ This page is for beta testers. It holds the downloads and the instructions; the 
 **From version 0.4.0, the app tells you about new versions itself.** If you have an older one, install 0.4.0 by hand once.
 To get an email about each new version too, click **Watch › Custom › Releases** at the top of this page (needs a free GitHub account).
 
-Requires macOS 12 or later, on Apple Silicon or Intel Macs.
+**For now, please use macOS 15.4 or later.** On macOS 15.3 and older, the app opens to a blank white window. This is a bug in
+versions up to 0.4.0, not something you did. Until it's fixed in version 0.4.1:
+- update macOS in **System Settings › General › Software Update**, if your Mac can;
+- or wait for 0.4.1, and download it here.
+
+Runs on Apple Silicon and Intel Macs.
 
 ## Conference outlines
 
