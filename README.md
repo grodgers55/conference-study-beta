@@ -4,9 +4,11 @@ Conference Study is an offline Mac app for studying conference message outlines:
 - notes under each outline point, with the referenced verses beside them;
 - highlights everywhere;
 - recordings and transcripts matched to the outline;
-- the Ministry Library, for looking up what a point quotes or any topic.
+- the Ministry Library, for looking up what a point quotes or any topic;
+- the official MinistryBooks.org website beside your notes;
+- a copy to read on your iPhone or iPad.
 
-Everything works without the internet, except looking something up in the Ministry Library and checking for updates.
+Everything works without the internet, except looking something up in the Ministry Library, reading MinistryBooks.org, checking for updates and sending a report.
 
 This page is for beta testers. It holds the downloads and the instructions; the app's source code isn't here.
 
@@ -14,15 +16,14 @@ This page is for beta testers. It holds the downloads and the instructions; the 
 
 **[Download the latest version](../../releases/latest)**: open the release, then click the `.dmg` file under **Assets**.
 
-**From version 0.4.0, the app tells you about new versions itself.** If you have an older one, install 0.4.0 by hand once.
+**From version 0.4.0, the app tells you about new versions itself.** If you have an older one, install the latest by hand once.
 To get an email about each new version too, click **Watch › Custom › Releases** at the top of this page (needs a free GitHub account).
 
-**For now, please use macOS 15.4 or later.** On macOS 15.3 and older, the app opens to a blank white window. This is a bug in
-versions up to 0.4.0, not something you did. Until it's fixed in version 0.4.1:
-- update macOS in **System Settings › General › Software Update**, if your Mac can;
-- or wait for 0.4.1, and download it here.
+**Did the app open to a blank white window?** Versions 0.2.0 to 0.4.0 did that on macOS 15.3 and older. Version 0.4.1 fixes it.
+The app can't update itself while the window is blank, so download 0.4.1 here and install it by hand. If it still stays white, write to
+conferencestudyapp@gmail.com with your macOS version.
 
-Runs on Apple Silicon and Intel Macs.
+Made for macOS 12 or later, on Apple Silicon or Intel Macs. We haven't been able to try it on macOS 12 or 13, so if you have one, tell us how it goes.
 
 ## Conference outlines
 
@@ -64,6 +65,36 @@ The first time you open the app, your Library already has two conferences in it:
 They're yours to write in. To remove one, use its **⋯** menu in the Library and choose **Move to Trash**. It won't come
 back, even when you install a new version.
 
+## MinistryBooks.org (from version 0.4.1)
+
+The MinistryBooks.org panel (the globe, last of the panel icons, or **View › Panels › MinistryBooks.org**) shows the official website. If you sign in there, that's between
+you and the site: the app never sees your password. References you save with a point stay readable offline.
+**Search MinistryBooks.org for this point** sends the site a few short phrases from that point. The same item in a verse's menu sends the verse's reference. Each only when you click it.
+
+- **If a search finds little**, click another phrase under the search box, or type your own words. The app picks phrases by simple rules, and some points need a different one.
+- **A saved reference opens the book**, not the exact page. The site doesn't offer page links that keep working, so note the message and page yourself.
+- **⌘F and Print** work on your conference, not on the website.
+- **On macOS 12 and 13**, you'll need to sign in to the site again each time you open the app.
+
+## A copy for your iPhone or iPad (from version 0.4.1)
+
+Take a conference with you to read on your phone or iPad, for example when you stand up to speak. The copy works
+without the internet.
+
+1. Open a conference and choose **File › Send to iPhone or iPad…**. It's also in the **⋯** menu, and in the conference's own menu in the Library.
+2. Choose the whole conference or only the message you have open.
+3. Choose the kind of file:
+   - **Web page:** tap a verse and it slides up. Tap the bar at the top for the contents and the text size.
+   - **Book:** opens in Apple Books. Tap a verse for a pop-up. It stays in your Books library, so it's easier to find again.
+   - **For an older iPhone or iPad, choose the book.** The web page is made for iOS 18.3 or newer. From iOS 17 it works, but close a verse with its **Close** button. Before iOS 17, verses can't open with a tap, so they're listed at the end of the page. To see your version, look in the device's **Settings › General › About**.
+4. Click **AirDrop…** and choose your device. Wi-Fi and Bluetooth need to be on for both. Or click **Save File…** and send it another way.
+
+To find the web page again, open the **Files** app and look in **Recents**, or in **Browse › Downloads**. If you
+can't see it there, search for the conference's name.
+
+- **It's only for reading.** What you do on the phone doesn't come back to the Mac, and the copy doesn't update by itself. After changing your notes, send a new copy.
+- **Your notes are in the file**, with your highlights, comments, study questions and answers, and to-dos. Keep that in mind before you send it to someone else. To share an outline without your notes, use **Share…** instead.
+
 ## Updates (from version 0.4.0)
 
 When there's a new version, a line at the bottom of the window says so. Click **Install** to download it, then
@@ -92,9 +123,9 @@ replacing the app doesn't touch them.
 
 ## If something goes wrong
 
+- **The window stays white and empty:** versions 0.2.0 to 0.4.0 do this on macOS 15.3 and older. Install 0.4.1 or later by hand. Updating macOS to 15.4 or later also fixes it.
 - **The app won't open after installing a new version:** install the previous version from [all releases](../../releases), and tell us which version failed. The full steps, and where the app keeps backups, are in [When an update goes wrong](RECOVERY.md).
 - **Something looks wrong in a conference:** don't delete anything. Quit the app, copy the conference's folder, and tell us what you did just before.
-- **To report a problem**, please include:
-  - the version (**Conference Study › About Conference Study**);
-  - your macOS version;
-  - what you expected, and what happened.
+- **To report a problem**, choose **Help › Report a Problem…** (from version 0.4.1), say what happened, add screenshots if they help, and click **Send**. The app and macOS versions go along. Nothing is taken from your conferences, but a screenshot can show your notes, so look it over first.
+- **To suggest something**, choose **Help › Suggest a Feature…**.
+- **If the app won't open, or a report can't be sent**, write to conferencestudyapp@gmail.com. Say which version of the app and of macOS you have.
