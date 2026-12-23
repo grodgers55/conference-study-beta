@@ -6,7 +6,7 @@ Conference Study is an offline Mac app for studying conference message outlines:
 - recordings and transcripts matched to the outline;
 - the Ministry Library, for looking up what a point quotes or any topic.
 
-Everything works without the internet except Ministry Library look-ups.
+Everything works without the internet, except looking something up in the Ministry Library and checking for updates.
 
 This page is for beta testers. It holds the downloads and the instructions; the app's source code isn't here.
 
@@ -14,8 +14,8 @@ This page is for beta testers. It holds the downloads and the instructions; the 
 
 **[Download the latest version](../../releases/latest)**: open the release, then click the `.dmg` file under **Assets**.
 
-**To hear about new versions**, click **Watch › Custom › Releases** at the top of this page (needs a free GitHub account).
-Or check back here.
+**From version 0.4.0, the app tells you about new versions itself.** If you have an older one, install 0.4.0 by hand once.
+To get an email about each new version too, click **Watch › Custom › Releases** at the top of this page (needs a free GitHub account).
 
 Requires macOS 12 or later, on Apple Silicon or Intel Macs.
 
@@ -59,7 +59,17 @@ The first time you open the app, your Library already has two conferences in it:
 They're yours to write in. To remove one, use its **⋯** menu in the Library and choose **Move to Trash**. It won't come
 back, even when you install a new version.
 
-## Installing a new version
+## Updates (from version 0.4.0)
+
+When there's a new version, a line at the bottom of the window says so. Click **Install** to download it, then
+**Restart now**, or let it install when you quit. Nothing is installed without a click, and your work is saved first.
+**Later** asks again tomorrow; **Skip this version** doesn't mention it again.
+
+- To look yourself: **Conference Study › Check for Updates…**
+- To turn off the automatic check: **Settings › Updates**.
+- If an update can't be installed, install the version by hand, as below.
+
+## Installing a new version by hand
 
 1. Quit Conference Study.
 2. Download the new DMG, open it, and drag the app into Applications, choosing **Replace**.
@@ -68,18 +78,16 @@ back, even when you install a new version.
 **Your conferences, notes and highlights are not inside the app.** They're in `Documents › Conference Study`, so
 replacing the app doesn't touch them.
 
-Automatic updates inside the app are coming in a later version. After you install that version once, new versions will
-be offered in the app.
-
 ## Your data
 
 - Conferences: `Documents › Conference Study › <conference name>`. Each folder holds `session.json` (your outline, notes and highlights), plus any recordings, transcripts and photos.
 - To make a backup at any time, copy the `Conference Study` folder somewhere safe.
 - **Before going back to an older version** of the app, copy your `Conference Study` folder first.
+- If a newer version saved a conference in a format your version doesn't know, it opens **read only**. Install the newest version to change it.
 
 ## If something goes wrong
 
-- **The app won't open after installing a new version:** install the previous version from [all releases](../../releases), and tell us which version failed.
+- **The app won't open after installing a new version:** install the previous version from [all releases](../../releases), and tell us which version failed. The full steps, and where the app keeps backups, are in [When an update goes wrong](RECOVERY.md).
 - **Something looks wrong in a conference:** don't delete anything. Quit the app, copy the conference's folder, and tell us what you did just before.
 - **To report a problem**, please include:
   - the version (**Conference Study › About Conference Study**);
