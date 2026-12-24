@@ -6,9 +6,11 @@ Conference Study is an offline Mac app for studying conference message outlines:
 - recordings and transcripts matched to the outline;
 - the Ministry Library, for looking up what a point quotes or any topic;
 - the official MinistryBooks.org website beside your notes;
+- the Greek words behind New Testament verses;
+- a place for your enjoyment, and the hymns for each message;
 - a copy to read on your iPhone or iPad.
 
-Everything works without the internet, except looking something up in the Ministry Library, reading MinistryBooks.org, checking for updates and sending a report.
+Everything works without the internet, except looking something up in the Ministry Library, reading MinistryBooks.org, getting the hymns, checking for updates and sending a report.
 
 This page is for beta testers. It holds the downloads and the instructions; the app's source code isn't here.
 
@@ -20,7 +22,7 @@ This page is for beta testers. It holds the downloads and the instructions; the 
 To get an email about each new version too, click **Watch › Custom › Releases** at the top of this page (needs a free GitHub account).
 
 **Did the app open to a blank white window?** Versions 0.2.0 to 0.4.0 did that on macOS 15.3 and older. Version 0.4.1 fixes it.
-The app can't update itself while the window is blank, so download 0.4.1 here and install it by hand. If it still stays white, write to
+The app can't update itself while the window is blank, so download the latest version here and install it by hand. If it still stays white, write to
 conferencestudyapp@gmail.com with your macOS version.
 
 Made for macOS 12 or later, on Apple Silicon or Intel Macs. We haven't been able to try it on macOS 12 or 13, so if you have one, tell us how it goes.
@@ -35,7 +37,7 @@ Available now: *The Believers (2)*, December Semiannual Training (2026), 12 mess
 ## Install
 
 1. Open the `Conference-Study-<version>.dmg` file you downloaded.
-2. Drag **Conference Study** into your **Applications** folder. Always install it there: running it straight from the disk image or from Downloads causes problems.
+2. In the window that opens, drag **Conference Study** onto the **Applications** folder beside it. Always install it there: running it straight from the disk image or from Downloads causes problems.
 3. Eject the disk image.
 4. Open **Conference Study** from Applications.
 
@@ -54,7 +56,8 @@ You need to do this once for each version you install from a disk image.
 ### Permissions
 
 The app may ask for access to your **Documents** folder (where it keeps your conferences), and, if you use them, the
-microphone or speech recognition. These requests can come back after you install a new version. That's expected during the beta.
+microphone or speech recognition. macOS asks once more after you install a new version. That's expected during the beta.
+If you clicked **Don't Allow** by mistake, turn it on in **System Settings › Privacy & Security › Files & Folders**.
 
 ## Preloaded conferences
 
@@ -73,8 +76,31 @@ you and the site: the app never sees your password. References you save with a p
 
 - **If a search finds little**, click another phrase under the search box, or type your own words. The app picks phrases by simple rules, and some points need a different one.
 - **A saved reference opens the book**, not the exact page. The site doesn't offer page links that keep working, so note the message and page yourself.
+- **If the site looks too big**, click **−** in the bar above it (from version 0.5.0). The app remembers the size.
 - **⌘F and Print** work on your conference, not on the website.
 - **On macOS 12 and 13**, you'll need to sign in to the site again each time you open the app.
+
+## Speaker, hymns, sections and Enjoyment (from version 0.5.0)
+
+- **Speaker and hymns** go under a message's Scripture Reading. For hymns, type numbers (`1152 392`) or a first line. Click a tag to read the hymn beside your notes. Right-click it for its page on songbase.life, a link of your own, or to remove it.
+- **The hymns download once**, the first time you use them (about 4 MB, from songbase.life). If you're not online, the app says so and downloads them when you are. After that they work without the internet.
+- **Your own sections:** click **+ Add a section** below the Conclusion and type. Click its name to change it.
+- **Enjoyment** (the heart) has a page for each message and one for the whole conference. Type **@** to tag a point or a verse.
+
+## Greek words (from version 0.5.0)
+
+Open the **Word study** panel (the **α** icon, or **View › Panels › Word study**). At the top are the Greek words of the point's New Testament verses, each over its meaning there.
+
+1. **Click a word** to study it below: its sound, meaning, full dictionary entry, footnotes on it, and every other place it appears. The arrow keys move between words.
+2. **Choose another point** and the words at the top change. The word you're studying stays until you click another.
+3. **The pin** keeps the word with the point you're on. Click it there to open the word again.
+
+For a quick look without the panel, choose **Greek** on the line under a verse, or **Greek words** in the verse's menu, and click a word. **Study this word** opens the panel.
+
+- **It needs no internet.** The one exception is **Search the Ministry Library** in the panel, which looks the word up only when you click it.
+- **Old Testament verses don't have it yet.**
+- **Footnotes are matched by their English word**, so some are missed. **All footnotes at these verses** has them all. Very common words, such as "the", have no footnotes section.
+- **Words in [brackets]** aren't in every Greek edition.
 
 ## A copy for your iPhone or iPad (from version 0.4.1)
 
@@ -108,7 +134,7 @@ When there's a new version, a line at the bottom of the window says so. Click **
 ## Installing a new version by hand
 
 1. Quit Conference Study.
-2. Download the new DMG, open it, and drag the app into Applications, choosing **Replace**.
+2. Download the new DMG, open it, and drag the app onto the Applications folder in its window, choosing **Replace**.
 3. Open it, allowing it in Privacy & Security again if asked.
 
 **Your conferences, notes and highlights are not inside the app.** They're in `Documents › Conference Study`, so
@@ -117,7 +143,8 @@ replacing the app doesn't touch them.
 ## Your data
 
 - Conferences: `Documents › Conference Study › <conference name>`. Each folder holds `session.json` (your outline, notes and highlights), plus any recordings, transcripts and photos.
-- To make a backup at any time, copy the `Conference Study` folder somewhere safe.
+- **Backups are made for you** (from version 0.5.0): of everything, the first time a new version opens, and of each conference once a day, before its first change. Find them in **Settings › Backups**. Opening one adds a separate copy and never replaces what you have.
+- Those backups are on the same Mac. **Save a Backup File…**, on the same page, puts all your conferences in one file to keep somewhere else.
 - **Before going back to an older version** of the app, copy your `Conference Study` folder first.
 - If a newer version saved a conference in a format your version doesn't know, it opens **read only**. Install the newest version to change it.
 
