@@ -61,12 +61,14 @@ If you clicked **Don't Allow** by mistake, turn it on in **System Settings › P
 
 ## Preloaded conferences
 
-The first time you open the app, your Library already has two conferences in it:
-- **The 2026 Thanksgiving conference**, *The Overcoming Life as Portrayed in Song of Songs*: all six messages, with Message One's recording and transcript. Use it to try notes, verses, highlights and audio.
-- **The Believers (2)**, the December 2026 Semiannual Training outline: all 12 messages.
+The first time you open the app, your Library already has a conference in it: **The Believers (2)**, the December 2026
+Semiannual Training outline, all 12 messages.
 
-They're yours to write in. To remove one, use its **⋯** menu in the Library and choose **Move to Trash**. It won't come
+It's yours to write in. To remove it, use its **⋯** menu in the Library and choose **Move to Trash**. It won't come
 back, even when you install a new version.
+
+Versions before 0.5.1 also came with the 2026 Thanksgiving conference. If you have it, it stays in your Library with
+your notes, highlights and its audio.
 
 ## MinistryBooks.org (from version 0.4.1)
 
