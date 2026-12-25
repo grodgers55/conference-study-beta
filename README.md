@@ -8,6 +8,7 @@ Conference Study is an offline Mac app for studying conference message outlines:
 - the official MinistryBooks.org website beside your notes;
 - the Greek words behind New Testament verses;
 - a place for your enjoyment, and the hymns for each message;
+- your conferences in Claude or ChatGPT, if you choose to turn that on;
 - a copy to read on your iPhone or iPad.
 
 Everything works without the internet, except looking something up in the Ministry Library, reading MinistryBooks.org, getting the hymns, checking for updates and sending a report.
@@ -57,7 +58,7 @@ You need to do this once for each version you install from a disk image.
 
 The app may ask for access to your **Documents** folder (where it keeps your conferences), and, if you use them, the
 microphone or speech recognition. macOS asks once more after you install a new version. That's expected during the beta.
-If you clicked **Don't Allow** by mistake, turn it on in **System Settings › Privacy & Security › Files & Folders**.
+If the app seems to be waiting, look for that message: it may be behind another window. If you clicked **Don't Allow** by mistake, turn it on in **System Settings › Privacy & Security › Files & Folders**.
 
 ## Preloaded conferences
 
@@ -88,6 +89,15 @@ you and the site: the app never sees your password. References you save with a p
 - **The hymns download once**, the first time you use them (about 4 MB, from songbase.life). If you're not online, the app says so and downloads them when you are. After that they work without the internet.
 - **Your own sections:** click **+ Add a section** below the Conclusion and type. Click its name to change it.
 - **Enjoyment** (the heart) has a page for each message and one for the whole conference. Type **@** to tag a point or a verse.
+
+## Verses, hymns and AI tools (from version 0.6.0)
+
+- **Drag a verse** from the Verses panel into a notes box, or drop it on a point to put it in that point's notes. In the **Bible panel**, drag the verse's number. Point at the number to pin, tag or copy the verse.
+- **A hymn or a chapter named in a point or a note is a link.** Click "Hymn 392" or "Jeremiah 2" to open it beside your notes.
+- **Outlines you already have are read again once**, so a reference like "2:13" goes to the book its point names. References you set yourself stay as they are.
+- **Copy for AI** (in the **⋯** menu, or when you right-click a message or a point) copies it as text to paste into Claude, ChatGPT or another AI tool.
+- **Settings › AI Tools** lets the Claude and ChatGPT Mac apps read the conferences you tick. It's off until you turn it on, and they can't change anything. What they read goes to their company, and that can include your notes, so choose what to include. Turning it off removes the copy they read from.
+- **If you move the app to another folder**, add it to Claude or ChatGPT again.
 
 ## Greek words (from version 0.5.0)
 
