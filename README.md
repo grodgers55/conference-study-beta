@@ -4,6 +4,7 @@ Conference Study is an offline Mac app for studying conference message outlines:
 - notes under each outline point, with the referenced verses beside them;
 - highlights everywhere;
 - recordings and transcripts matched to the outline;
+- the Life-Study, to read and search without the internet;
 - the Ministry Library, for looking up what a point quotes or any topic;
 - the official MinistryBooks.org website beside your notes;
 - the Greek words behind New Testament verses;
@@ -88,10 +89,23 @@ you and the site: the app never sees your password. References you save with a p
 - **Speaker and hymns** go under a message's Scripture Reading. For hymns, type numbers (`1152 392`) or a first line. Click a tag to read the hymn beside your notes. Right-click it for its page on songbase.life, a link of your own, or to remove it.
 - **The hymns download once**, the first time you use them (about 4 MB, from songbase.life). If you're not online, the app says so and downloads them when you are. After that they work without the internet.
 - **Your own sections:** click **+ Add a section** below the Conclusion and type. Click its name to change it.
+- **Study questions** can be tagged to the points they're about: click **Tag points**, then the points. To untag one, click the **✕** on its tag, or right-click the point and choose **Untag Q1**.
 - **Enjoyment** (the heart) has a page for each message and one for the whole conference. Type **@** to tag a point or a verse.
+
+## Life-Study (from version 0.7.0)
+
+Open the **Life-Study** panel from its icon (the letters **LS**), or **View › Panels › Life-Study**. It works without the internet. The first time takes a few seconds.
+
+- **Read:** choose a book, then a message. The words are exactly the printed ones, misprints too.
+- **Search** in one box: words, a verse (`John 1:14`), or a book and message number (`John 3`). **Exact match** finds a phrase.
+- **For this point** lists messages on the point's verses and on its words. Take out words that don't matter.
+- **In your notes:** drag a paragraph, or select words and right-click. The quote keeps its words and its source. Click the source to open the message.
+- **Some charts are missing**, mostly in Ezekiel and Mark, because they aren't in the files the app was made from.
 
 ## Verses, hymns and AI tools (from version 0.6.0)
 
+- **Drag the panel icons** (from version 0.7.0) up or down to put them in your own order. To hide panels you don't use, go to **Settings › General › Panel icons**. Nothing in them is deleted.
+- **A highlighted verse** (from version 0.7.0) is highlighted only in the message where you did it.
 - **Drag a verse** from the Verses panel into a notes box, or drop it on a point to put it in that point's notes. In the **Bible panel**, drag the verse's number. Point at the number to pin, tag or copy the verse.
 - **A hymn or a chapter named in a point or a note is a link.** Click "Hymn 392" or "Jeremiah 2" to open it beside your notes.
 - **Outlines you already have are read again once**, so a reference like "2:13" goes to the book its point names. References you set yourself stay as they are.
@@ -120,7 +134,7 @@ Take a conference with you to read on your phone or iPad, for example when you s
 without the internet.
 
 1. Open a conference and choose **File › Send to iPhone or iPad…**. It's also in the **⋯** menu, and in the conference's own menu in the Library.
-2. Choose the whole conference or only the message you have open.
+2. It starts on the message you have open. Choose **Whole conference** to send all of it.
 3. Choose the kind of file:
    - **Web page:** tap a verse and it slides up. Tap the bar at the top for the contents and the text size.
    - **Book:** opens in Apple Books. Tap a verse for a pop-up. It stays in your Books library, so it's easier to find again.
