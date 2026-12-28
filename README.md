@@ -12,7 +12,7 @@ Conference Study is an offline Mac app for studying conference message outlines:
 - your conferences in Claude or ChatGPT, if you choose to turn that on;
 - a copy to read on your iPhone or iPad.
 
-Everything works without the internet, except looking something up in the Ministry Library, reading MinistryBooks.org, getting the hymns, checking for updates and sending a report.
+Everything works without the internet, except looking something up in the Ministry Library, reading MinistryBooks.org, getting the hymns, importing from LSMwebcast.com, checking for updates and sending a report.
 
 This page is for beta testers. It holds the downloads and the instructions; the app's source code isn't here.
 
@@ -83,6 +83,18 @@ you and the site: the app never sees your password. References you save with a p
 - **If the site looks too big**, click **−** in the bar above it (from version 0.5.0). The app remembers the size.
 - **⌘F and Print** work on your conference, not on the website.
 - **On macOS 12 and 13**, you'll need to sign in to the site again each time you open the app.
+
+## Importing outlines (from version 0.8.0)
+
+- **Several PDFs or photos at once:** hold **⌘** as you click them, or drop them on the Library together. A PDF for each message becomes one conference.
+- **From LSMwebcast.com:** in the Library, open the **Import outline** menu, choose **Import from LSMwebcast.com…** and paste a conference page's URL. Its English outlines come in with each message's date, speaker and hymns.
+- **Message details** (on the **Overview**, and while you import) has every message's title, date, speaker and hymns in one window. To fill it in, drop a screenshot or a PDF of the table, or paste the table or the page's URL. What you already have is replaced only if you tick it.
+- **Key statements** can be added on the Overview from a PDF, a screenshot, a photo or pasted text.
+- **Look an import over before you save it.** Everything read from a file can have mistakes, a photo most of all.
+
+## To-dos (from version 0.8.0)
+
+**To-dos**, under Favorites in the Library, has the to-dos of every conference. Tick, edit or delete them there, or click one to go to its point. The panel beside a message has the ones in that message or that conference.
 
 ## Speaker, hymns, sections and Enjoyment (from version 0.5.0)
 
@@ -171,7 +183,7 @@ replacing the app doesn't touch them.
 - Conferences: `Documents › Conference Study › <conference name>`. Each folder holds `session.json` (your outline, notes and highlights), plus any recordings, transcripts and photos.
 - **Backups are made for you** (from version 0.5.0): of everything, the first time a new version opens, and of each conference once a day, before its first change. Find them in **Settings › Backups**. Opening one adds a separate copy and never replaces what you have.
 - Those backups are on the same Mac. **Save a Backup File…**, on the same page, puts all your conferences in one file to keep somewhere else.
-- **Before going back to an older version** of the app, copy your `Conference Study` folder first.
+- **Before going back to an older version** of the app, copy your `Conference Study` folder first. If you were importing several PDFs at once, finish that first: versions before 0.8.0 keep only the first PDF.
 - If a newer version saved a conference in a format your version doesn't know, it opens **read only**. Install the newest version to change it.
 
 ## If something goes wrong
