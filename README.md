@@ -88,9 +88,21 @@ you and the site: the app never sees your password. References you save with a p
 
 - **Several PDFs or photos at once:** hold **⌘** as you click them, or drop them on the Library together. A PDF for each message becomes one conference.
 - **From LSMwebcast.com:** in the Library, open the **Import outline** menu, choose **Import from LSMwebcast.com…** and paste a conference page's URL. Its English outlines come in with each message's date, speaker and hymns.
-- **Message details** (on the **Overview**, and while you import) has every message's title, date, speaker and hymns in one window. To fill it in, drop a screenshot or a PDF of the table, or paste the table or the page's URL. What you already have is replaced only if you tick it.
+- **Message details** (on the **Overview**, and while you import) has every message's title, date, speaker and hymns in one window. To fill it in, drop a screenshot or a PDF of the table, or paste the table. You can also paste a conference page's URL from LSMwebcast.com and click **Read**: the page opens in a window, and when you can see its table, click **Use this page**. You check what would change first, and what you already have stays unless you choose otherwise.
 - **Key statements** can be added on the Overview from a PDF, a screenshot, a photo or pasted text.
 - **Look an import over before you save it.** Everything read from a file can have mistakes, a photo most of all.
+
+## Opening a conference (from version 0.9.0)
+
+- **Click a conference** in the Library to open its Overview, which lists its messages.
+- **Continue**, on the card or beside a conference, takes you back to your last place.
+- **The arrow** beside a conference shows its messages. Click one to go straight to it.
+
+## Recordings and transcripts (from version 0.9.0)
+
+- **Add several recordings at once:** on the **Overview**, choose the files or drop them on the list of messages. They're matched by the message number in their names. Check the list, then add them.
+- **Transcribing needs macOS 26 or newer.** It happens on your Mac, three messages at a time, and you can keep studying. A transcript is made by a computer, so it can have mistakes.
+- **Search a transcript** with the search icon at the top of the **Transcript** panel. **Search everywhere** (**⇧⌘F**) finds what was said in all your conferences.
 
 ## To-dos (from version 0.8.0)
 
